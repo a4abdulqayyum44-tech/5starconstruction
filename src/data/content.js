@@ -1,6 +1,6 @@
 // All website copy lives here so it can be edited without touching components.
 //
-// Home page photos: drop originals into /public, run `npm run images` (runs automatically
+// Home page photos: drop originals into /images-src, run `npm run images` (runs automatically
 // on dev/build) and reference the optimized copy as /img/home/<file-name-in-kebab-case>.webp.
 // An image set to null shows a navy placeholder instead.
 

@@ -27,13 +27,16 @@ npm run preview  # serve the production build
 
 ## Photos
 
-| Put originals in      | Optimized copies go to | Used by |
-| --------------------- | ---------------------- | ------- |
-| `public/*.png / .jpg` | `public/img/home/`     | Home page (choose spots in `content.js`) |
-| `public/gallery/`     | `public/img/gallery/`  | Gallery page (picked up automatically) |
-| `public/logo.png`     | `public/img/logo.webp` | Header & footer |
+| Put originals in          | Optimized copies go to | Used by |
+| ------------------------- | ---------------------- | ------- |
+| `images-src/*.png / .jpg` | `public/img/home/`     | Home page (choose spots in `content.js`) |
+| `images-src/gallery/`     | `public/img/gallery/`  | Gallery page (picked up automatically) |
+| `images-src/logo.png`     | `public/img/logo.webp` | Header & footer |
 
-**Add a gallery photo:** drop it into `public/gallery/` and restart `npm run dev`.
+Originals stay in `images-src/` (outside `public/`), so only the optimized WebP files are copied
+into `dist/` on build. Deleting an original also deletes its WebP copies on the next run.
+
+**Add a gallery photo:** drop it into `images-src/gallery/` and restart `npm run dev`.
 To give it a caption and category, add its file name to `src/data/gallery.js`
 (otherwise it shows under "All" as "Project photo").
 

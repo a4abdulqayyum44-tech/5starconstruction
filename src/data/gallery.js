@@ -1,4 +1,4 @@
-// Gallery photos come from public/gallery (see scripts/optimize-images.mjs).
+// Gallery photos come from images-src/gallery (see scripts/optimize-images.mjs).
 // To caption / categorise a photo, add its original file name below.
 // New photos that are not listed here still appear, under "All".
 
